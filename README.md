@@ -98,7 +98,7 @@ APKs are built in the cloud with EAS. The project belongs to the **lar-developer
 
 | Profile | Backend | Use |
 | --- | --- | --- |
-| `preview` | Production API (`https://18-218-158-116.sslip.io`) | Testing and demos |
+| `preview` | Production API (`https://api.capilar.app`) | Testing and demos |
 | `production` | Production API | Final delivery |
 | `development` | — | Development build (needed later for push notifications) |
 
